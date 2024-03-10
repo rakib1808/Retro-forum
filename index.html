@@ -26,29 +26,42 @@
 
         <!-- nav section start -->
         <nav class=" md:flex md:justify-between">
-            <img src="./images/logo.png" alt="">
+            <div class="tooltip" data-tip="Logo">
+                <img src="./images/logo.png" alt="">
+            </div>
+            
             <div class=" md:flex md:justify-betwee gap-4 max- ">
-                <button class="bg-gray-200 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6    h-6">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
-                  </svg>
-                </button>
-                <button class="bg-gray-200 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 0 1 1.13-1.897L16.863 4.487Zm0 0L19.5 7.125" />
+                <div class="tooltip" data-tip="Home">
+                    <button class="bg-gray-50 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6    h-6">
+                         <path stroke-linecap="round" stroke-linejoin="round" d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
                       </svg>
-                </button>
+                    </button>
+                </div>
+                
+                <div class="tooltip" data-tip="Editor">
+                    <button class="  bg-gray-50 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 0 1 1.13-1.897L16.863 4.487Zm0 0L19.5 7.125" />
+                        </svg>
+                    </button>
+                </div>              
 
-                <button class="bg-gray-200 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M18 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0ZM3 19.235v-.11a6.375 6.375 0 0 1 12.75 0v.109A12.318 12.318 0 0 1 9.374 21c-2.331 0-4.512-.645-6.374-1.766Z" />
-                      </svg>
-                </button>
+                <div class="tooltip" data-tip="Add">
+                    <button class="bg-gray-50 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 7.5v3m0 0v3m0-3h3m-3 0h-3m-2.25-4.125a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0ZM3 19.235v-.11a6.375 6.375 0 0 1 12.75 0v.109A12.318 12.318 0 0 1 9.374 21c-2.331 0-4.512-.645-6.374-1.766Z" />
+                          </svg>
+                    </button>
+                </div>              
 
-                <button class="bg-gray-200 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
-                      </svg> 
-                </button>
+                <div class="tooltip" data-tip="Flag">
+                    <button class="bg-gray-50 justify-around items-center flex h-14 w-14 border border-slate-400 rounded-full shadow-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+                          </svg> 
+                    </button>
+                </div>               
 
                 <button class=" bg-blue-600 rounded-full h-16 w-40 shadow-lg">
                     <h3 class="text-white font-sans text-2xl">Sign In</h3>
@@ -60,13 +73,13 @@
         <!-- banner section start -->
         <section class="hero min-h-screen bg-[#12132D] border items-center rounded-3xl mt-10 flex justify-around" style="background-image: url(./images/bgbanner.png)">
             
-            <div>
+            <div class="w-96">
                 <h1 class="text-white font-sans font-semibold text-5xl">Welcome to the <br> <span class="text-blue-300">ReTro</span> Forum</h1>
                 <p class="text-white mt-4 mb-6">Share your favorite opinion and win and wp forum coffee mug!</p>
-                <input  class="max-sm:w-52 w-80 h-12 rounded-full p-2" type="text" placeholder=" Search here something">  <button class="text-white bg-indigo-400 rounded-full h-10 w-20 -ml-24">Search</button> 
+                <input  class="max-sm:w-52 w-80 h-12 rounded-full p-2" type="text" placeholder=" Search here something">  <button class="text-white bg-[#797DFC] rounded-full h-10 w-20 -ml-24">Search</button> 
             </div>  
 
-            <div class=" max-sm:p-10 max-sm:mt-10">
+            <div class=" max-sm:p-10 max-sm:mt-10 w-96">
                 <div class="bg-white p-6 rounded-3xl ">
                     <div class="flex justify-between mt-5 bg-slate-100 shadow-2xl gap-20">
                         <p> Register User </p>
@@ -445,7 +458,6 @@
                         </div>
                 </div>    
             </div>
-
         </section>
          <!-- Let's Discuss section End-->
 

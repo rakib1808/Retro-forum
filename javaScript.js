@@ -1,5 +1,4 @@
 function myFunction1() {
-
     const pclass = '10 Kids Unaware of Their Halloween Costume'      
     document.getElementById("p1").innerText = pclass;
     const numberClass = '1,568'
